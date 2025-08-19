@@ -1,0 +1,32 @@
+.dashboard-container {
+    padding: 20px;
+    background-color: #f9f9f9;
+    min-height: 100vh;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.dashboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.dashboard-table th,
+.dashboard-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.dashboard-table th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.dashboard-table select {
+    padding: 5px;
+    border-radius: 4px;
+}

@@ -1,0 +1,120 @@
+/* Updated MenuItem.css */
+.menu-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+}
+
+.category-sidebar {
+    width: 20%;
+    background-color: #333;
+    padding: 20px;
+    color: #fff;
+}
+
+.category-sidebar button {
+    display: block;
+    background-color: transparent;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.category-sidebar .active {
+    background-color: #ff7b00;
+    border-radius: 5px;
+}
+
+.menu-content {
+    width: 80%;
+    padding: 20px;
+}
+
+.menu-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.menu-item-card {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.item-details {
+    margin-bottom: 10px;
+}
+
+.item-image-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantity-btn {
+    background-color: #ff7b00;
+    color: #fff;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.view-more, .add-to-cart {
+    background-color: #00A200;
+    color: #fff;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.view-more {
+    background-color: #ff7b00;
+}
+
+.description {
+    color: #757575;
+    margin-top: 5px;
+}
+
+/* View Cart Section */
+.view-cart {
+    position: sticky;
+    bottom: 0;
+    background-color: #fff;
+    padding: 10px;
+    border-top: 2px solid #e0e0e0;
+    text-align: center;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.view-cart-btn {
+    background-color: #ff7b00;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 18px;
+    font-weight: bold;
+}

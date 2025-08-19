@@ -1,0 +1,35 @@
+.sales-report-container {
+    background-color: #f4f4f4;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.sales-report-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+#salesTable {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#salesTable th, #salesTable td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+#salesTable thead th {
+    background-color: #3498db;
+    color: #fff;
+}
+
+#salesTable tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+#salesTable tbody tr:hover {
+    background-color: #eaf2ff;
+}
